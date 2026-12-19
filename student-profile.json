@@ -1,0 +1,89 @@
+{
+  "student_id": "user_001",
+  "target_language": "pt-PT",
+  "current_stage": "LEARNING",
+  "cognitive_profile": {
+    "memory_type": "lexical_chunks",
+    "preferred_pace": "medium",
+    "session_limit_minutes": 15,
+    "interests": ["travel", "cafe_and_food", "daily_life"],
+    "notes": "Лучше запоминает целые речевые клише в живых ситуациях, чем списки изолированных слов."
+  },
+  "levels": {
+    "vocabulary": "A0",
+    "grammar": "A0+",
+    "pronunciation": "A0+"
+  },
+  "progress_tracking": {
+    "lessons_completed_since_last_test": 0,
+    "practice_sessions": [
+      {
+        "session_type": "oral-written-trainer",
+        "date": "2026-12-17",
+        "lesson_topic": "estar (2-е и 3-е лицо) + фразы для кафе",
+        "correct_answers": 5,
+        "total_exercises": 9,
+        "accuracy_percentage": 56
+      },
+      {
+        "session_type": "oral-written-trainer",
+        "date": "2026-12-19",
+        "lesson_topic": "Закрепление: estar (формы) + вежливые фразы в кафе",
+        "correct_answers": 1,
+        "total_exercises": 5,
+        "accuracy_percentage": 20
+      },
+      {
+        "session_type": "oral-written-trainer",
+        "date": "2026-12-19",
+        "lesson_topic": "Овладеваем формами estar + род и артикли (no/na)",
+        "correct_answers": 5,
+        "total_exercises": 5,
+        "accuracy_percentage": 100
+      }
+    ],
+    "mastered_items": [
+      "Eu estou em casa. [эу што́у эйн ка́за] — Я дома",
+      "Eu estou em São Petersburgo. [эу што́у эйн са́у пэтэржбу́ргу] — Я в Санкт-Петербурге",
+      "Eu estou no Brasil. [эу што́у ну брэзи́л] — Я в Бразилии",
+      "Onde estás? [о́ндэ шта́ш?] — Где ты (находишься)?",
+      "A mesa está livre? [а мэ́за шта́ ли́врэ?] — Столик свободен?",
+      "O senhor está pronto? [у синьо́р шта́ про́нту?] — Вы готовы? (к мужчине)",
+      "A senhora está pronta? [а синьо́ра шта́ про́нта?] — Вы готовы? (к женщине)",
+      "Onde está o café? [о́ндэ шта́ у кэфэ́?] — Где находится кафе?",
+      "Eu estou pronta. [эу што́у про́нта] — Я готова",
+      "Eu estou no café. [эу що́у ну кэфэ́] — Я в кафе",
+      "Tu estás no café? [ту шта́ш ну кэфэ́?] — Ты в кафе?",
+      "Ele está no café. [э́лэ шта́ ну кэфэ́] — Он в кафе",
+      "Ela está na mesa. [э́ла шта́ на ма́за] — Она за столом",
+      "Tu estás aqui com João? [ту шта́ш а́ки ку жу́ан?] — Ты здесь с Жуаном?",
+      "João está no escritório principal. [жу́ан шта́ ну шкриту́рьу принципа́л] — Жуан в главном офисе"
+    ],
+    "weak_spots": [
+      "КРИТИЧНО: Слитные предлоги (no/na/nos/nas) с географическими названиями и местами — забывает применять, пишет 'em o Porto' вместо 'no Porto'",
+      "Лексика состояний: путает значения прилагательных (pronto/pronta для готовности vs. livre для доступности vs. ocupado для занятости)",
+      "Артикли перед географическими названиями: иногда забывает их опускать (em Lisboa без артикля, но no Porto с артиклем)"
+    ]
+  },
+  "lesson_history": [
+    {
+      "lesson_number": 1,
+      "topic": "Глагол estar (1-е лицо) + предлог em с городами и исключениями",
+      "date": "2026-12-13",
+      "status": "completed"
+    },
+    {
+      "lesson_number": 2,
+      "topic": "Глагол estar (2-е и 3-е лицо) + фразы для кафе",
+      "date": "2026-12-17",
+      "status": "completed"
+    },
+    {
+      "lesson_number": 3,
+      "topic": "Овладеваем формами estar + род и артикли (no/na)",
+      "date": "2026-12-19",
+      "status": "completed"
+    }
+  ],
+  "next_lesson_topic": "Урок 4: КРИТИЧЕСКИЙ ФОКУС НА СЛИТНЫХ ПРЕДЛОГАХ (no/na/nos/nas) + географические названия (Porto, Brasil, São Petersburgo, Lisboa) + место в пространстве"
+}
